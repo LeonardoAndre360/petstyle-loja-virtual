@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loja de Pets</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 font-sans">
+
+    <!-- Header -->
+    <header class="bg-blue-600 text-white py-4">
+        <div class="container mx-auto flex flex-col sm:flex-row justify-between items-center px-4">
+            <div class="text-2xl font-bold mb-4 sm:mb-0">PetShop</div>
+            <nav>
+                <ul class="flex space-x-6">
+                    <li><a href="#" class="hover:underline">Home</a></li>
+                    <li><a href="#produtos" class="hover:underline">Produtos</a></li>
+                    <li><a href="#depoimentos" class="hover:underline">Depoimentos</a></li>
+                    <li><a href="#contato" class="hover:underline">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Seção Hero -->
+    <section id="hero" class="bg-blue-100 py-16 text-center">
+        <div class="container mx-auto px-4">
+            <h1 class="text-4xl font-bold mb-4">Bem-vindo à Nossa Loja de Pets!</h1>
+            <p class="text-lg mb-8">Tudo o que seu pet precisa para ser feliz e saudável.</p>
+            <img src="https://northernvirginiamag.com/wp-content/uploads/2021/12/petstore.jpg" alt="Loja de pets" class="mx-auto rounded-lg shadow-lg max-w-full h-auto">
+        </div>
+    </section>
+
+    <!-- Seção Produtos -->
+    <section id="produtos" class="py-16">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-8">Nossos Produtos</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Card 1: Cama para Cachorro -->
+                <div class="bg-white rounded-lg shadow-md p-4 flex flex-col items-center">
+                    <img src="https://cdn.thewirecutter.com/wp-content/media/2023/12/dog-bed-2048px-5811.jpg?auto=webp&quality=75&width=1024" alt="Cama para Cachorro" class="w-full h-48 object-cover rounded-md mb-4">
+                    <h3 class="text-xl font-semibold mb-2">Cama Confortável para Cachorro</h3>
+                    <p class="text-gray-600 mb-2">Cama macia e acolhedora para o descanso do seu pet.</p>
+                    <p class="text-blue-600 font-bold">R$ 150,00</p>
+                </div>
+
+                <!-- Card 2: Brinquedo para Gato -->
+                <div class="bg-white rounded-lg shadow-md p-4 flex flex-col items-center">
+                    <img src="https://www.hartz.com/wp-content/uploads/2018/10/3270015690_hartz_just_for_cats_super_hunters_variety_pack_cat_toy_side_898x562.jpg" alt="Brinquedo para Gato" class="w-full h-48 object-cover rounded-md mb-4">
+                    <h3 class="text-xl font-semibold mb-2">Brinquedo Divertido para Gato</h3>
+                    <p class="text-gray-600 mb-2">Brinquedo interativo para horas de diversão.</p>
+                    <p class="text-blue-600 font-bold">R$ 50,00</p>
+                </div>
+
+                <!-- Card 3: Coleira para Cachorro -->
+                <div class="bg-white rounded-lg shadow-md p-4 flex flex-col items-center">
+                    <img src="https://www.marcpetite.com/cdn/shop/products/Romean-Black-Designer-Dog-Collar-and-leash-by-Marc-Petite-2022_1200x.jpg?v=1645393113" alt="Coleira para Cachorro" class="w-full h-48 object-cover rounded-md mb-4">
+                    <h3 class="text-xl font-semibold mb-2">Coleira Estilosa para Cachorro</h3>
+                    <p class="text-gray-600 mb-2">Coleira durável e fashion para passeios.</p>
+                    <p class="text-blue-600 font-bold">R$ 80,00</p>
+                </div>
+
+                <!-- Card 4: Ração para Pet -->
+                <div class="bg-white rounded-lg shadow-md p-4 flex flex-col items-center">
+                    <img src="https://www.thesprucepets.com/thmb/-cGrh2a5TCHiw0_nhwzi-S1uKXY=/2119x0/filters:no_upscale():strip_icc()/preparing-natural-food-for-pets-1137592020-52ac6351f68e499fb22594085222ca60.jpg" alt="Ração para Pet" class="w-full h-48 object-cover rounded-md mb-4">
+                    <h3 class="text-xl font-semibold mb-2">Ração Saudável para Pet</h3>
+                    <p class="text-gray-600 mb-2">Alimento balanceado para a saúde do seu animal.</p>
+                    <p class="text-blue-600 font-bold">R$ 120,00</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Depoimentos -->
+    <section id="depoimentos" class="bg-gray-200 py-16">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-8">O Que Nossos Clientes Dizem</h2>
+            <div class="flex flex-col md:flex-row justify-center gap-6">
+                <div class="bg-white rounded-lg shadow-md p-6 max-w-md">
+                    <p class="italic">"Produtos de ótima qualidade e entrega rápida!"</p>
+                    <p class="text-right mt-2">- João Silva</p>
+                </div>
+                <div class="bg-white rounded-lg shadow-md p-6 max-w-md">
+                    <p class="italic">"Meu gato adora os brinquedos daqui!"</p>
+                    <p class="text-right mt-2">- Maria Oliveira</p>
+                </div>
+                <div class="bg-white rounded-lg shadow-md p-6 max-w-md">
+                    <p class="italic">"Atendimento excelente e preços justos."</p>
+                    <p class="text-right mt-2">- Ana Pereira</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Contato -->
+    <section id="contato" class="py-16">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-8">Entre em Contato</h2>
+            <div class="flex flex-col md:flex-row justify-center gap-8">
+                <div class="text-center md:text-left">
+                    <p class="mb-2"><strong>Email:</strong> contato@petshop.com</p>
+                    <p class="mb-2"><strong>Telefone:</strong> (11) 1234-5678</p>
+                </div>
+                <form class="bg-white rounded-lg shadow-md p-6 max-w-md w-full">
+                    <input type="text" placeholder="Seu Nome" class="w-full mb-4 p-2 border border-gray-300 rounded">
+                    <input type="email" placeholder="Seu Email" class="w-full mb-4 p-2 border border-gray-300 rounded">
+                    <textarea placeholder="Sua Mensagem" class="w-full mb-4 p-2 border border-gray-300 rounded h-24"></textarea>
+                    <button type="submit" class="bg-blue-600 text-white py-2 px-4 rounded hover:bg-blue-700">Enviar</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
